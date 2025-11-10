@@ -1,0 +1,4 @@
+User-Agent: *
+Disallow: 
+
+Sitemap: https://cruqzi.github.io/cruqzi/sitemap.txt
